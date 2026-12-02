@@ -1,0 +1,93 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+}
+
+.caja {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 12px;
+    padding: 8px 14px;
+    border: none;
+    border-radius: 4px;
+    background-color: #1976d2;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #125699;
+}
+
+#btnLimpiar {
+    background-color: #c62828;
+}
+
+#btnLimpiar:hover {
+    background-color: #9e1b1b;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #e9ecef;
+}
+
+.error {
+    color: #c62828;
+    font-weight: bold;
+}
+
+.ok {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+#resultadoBusqueda {
+    margin-top: 10px;
+    padding: 8px;
+    background-color: #f9f9f9;
+}

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Seguimiento de Mantenimiento</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="contenedor">
+    <h1>Sistema de seguimiento de mantenimiento</h1>
+
+    <div class="caja">
+        <h2>Nueva solicitud</h2>
+
+        <label>Código:</label>
+        <input type="text" id="codigo" placeholder="Ej: M001">
+
+        <label>Nombre del equipo:</label>
+        <input type="text" id="equipo" placeholder="Ej: Portátil oficina">
+
+        <label>Tipo de equipo:</label>
+        <select id="tipo">
+            <option value="">Seleccione...</option>
+            <option value="E01">Computador de escritorio ($30.000/h)</option>
+            <option value="E02">Computador portátil ($35.000/h)</option>
+            <option value="E03">Impresora ($25.000/h)</option>
+            <option value="E04">Equipo de red ($40.000/h)</option>
+            <option value="E05">Servidor ($60.000/h)</option>
+        </select>
+
+        <label>Horas estimadas:</label>
+        <input type="number" id="horas" placeholder="Ej: 2">
+
+        <label>Nivel de afectación (1 a 5):</label>
+        <input type="number" id="nivel" placeholder="1 a 5">
+
+        <button type="button" id="btnRegistrar">Registrar solicitud</button>
+        <p id="mensaje"></p>
+    </div>
+
+    <div class="caja">
+        <h2>Consultar solicitudes</h2>
+
+        <label>Filtrar por prioridad:</label>
+        <select id="filtroPrioridad">
+            <option value="Todas">Todas</option>
+            <option value="Baja">Baja</option>
+            <option value="Media">Media</option>
+            <option value="Alta">Alta</option>
+        </select>
+
+        <label>Buscar por código:</label>
+        <input type="text" id="buscarCodigo" placeholder="Ej: M003">
+        <button type="button" id="btnBuscar">Buscar</button>
+
+        <div id="resultadoBusqueda"></div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Equipo</th>
+                    <th>Tipo</th>
+                    <th>Horas</th>
+                    <th>Prioridad</th>
+                    <th>Costo</th>
+                </tr>
+            </thead>
+            <tbody id="tablaSolicitudes">
+                <tr>
+                    <td colspan="6">No hay solicitudes registradas.</td>
+                </tr>
+            </tbody>
+        </table> 
+    </div>
+
+    <div class="caja">
+        <h2>Equipos registrados</h2>
+        <p id="nombresEquipos">Ninguno</p>
+    </div>
+
+    <div class="caja">
+        <h2>Resumen general</h2>
+        <p>Total de solicitudes: <span id="totalSolicitudes">0</span></p>
+        <p>Solicitudes prioridad alta: <span id="totalAlta">0</span></p>
+        <p>Total de horas estimadas: <span id="totalHoras">0</span></p>
+        <p>Costo total estimado: <span id="costoTotal">$0</span></p>
+        <button type="button" id="btnLimpiar">Limpiar registros</button>
+        </div>
+    </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
